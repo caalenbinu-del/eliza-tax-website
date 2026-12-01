@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About &amp; Gallery | Eliza Tax And Accounting Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a class="brand-link" href="./index.html">
+                <img class="brand-logo" src="./images/image_099709.png" alt="Eliza Tax And Accounting Services logo" width="44" height="44">
+                <span class="brand-name">Eliza Tax And Accounting Services</span>
+            </a>
+            <button class="menu-toggle" type="button" id="menuToggle" aria-label="Toggle navigation menu">Menu</button>
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="./index.html">Home</a></li>
+                    <li><a class="nav-link" href="./services.html">Services</a></li>
+                    <li><a class="nav-link active" href="./about.html">About</a></li>
+                    <li><a class="nav-link nav-cta" href="./contact.html">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container banner-flex">
+                <div>
+                    <h1 class="page-title">About Eliza Tax And Accounting Services</h1>
+                    <p class="page-lead">Serving clients in Kazhakuttom, Thiruvananthapuram for 10+ years with 358 all 5-star Google reviews.</p>
+                </div>
+                <a class="btn btn-accent" href="./contact.html">Book Now</a>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container split-grid">
+                <div>
+                    <h2 class="section-title">Who We Support</h2>
+                    <p class="section-text">We work with salaried individuals, Technopark professionals, local business owners, startups, and entrepreneurs across Thiruvananthapuram, supported by 358 Google reviews that are all 5-star reviews.</p>
+                    <p class="section-text">Our office is located at Kazhakuttom Railway Station Rd, opposite Govt. HSS, Pallinada, Kazhakkoottam, Thiruvananthapuram, Kerala 695582.</p>
+                </div>
+                <div class="panel-box">
+                    <h3 class="card-title">Opening Hours &amp; Rating</h3>
+                    <p class="card-text">358 Google Reviews — All 5-Star Reviews</p>
+                    <p class="card-text">Monday – Saturday: 8:30 AM – 6:30 PM</p>
+                    <p class="card-text">Sunday: Closed</p>
+                    <a class="btn btn-primary" href="./contact.html">Book Now</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block section-alt">
+            <div class="container">
+                <h2 class="section-title">Office &amp; Team Gallery</h2>
+                <p class="section-intro">Click any photo to open the lightbox viewer or use the slider controls to browse.</p>
+
+                <div class="slider-box">
+                    <div class="slider-controls">
+                        <button class="btn btn-secondary" type="button" id="prevSlideBtn">Previous Photo</button>
+                        <span class="slider-counter" id="slideCounter">Photo 1 of 5</span>
+                        <button class="btn btn-secondary" type="button" id="nextSlideBtn">Next Photo</button>
+                    </div>
+                    <div class="slider-frame">
+                        <img class="slider-image" id="sliderImage" src="./images/Office1.jpg" alt="Workstation and consultation desk at Eliza Tax And Accounting Services office">
+                    </div>
+                    <p class="slider-caption" id="sliderCaption">Workstation and consultation desk at Eliza Tax And Accounting Services office</p>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <button class="gallery-thumb" type="button" data-index="0">
+                        <img class="thumb-img" src="./images/Office1.jpg" alt="Workstation and consultation desk at Eliza Tax And Accounting Services office">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-index="1">
+                        <img class="thumb-img" src="./images/Office2.png" alt="Staff member working at desk inside Kazhakuttom office">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-index="2">
+                        <img class="thumb-img" src="./images/Office3.jpg" alt="Glass partition interior and seating area in the office">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-index="3">
+                        <img class="thumb-img" src="./images/Office4.png" alt="Front desk and laptop setup inside the office">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-index="4">
+                        <img class="thumb-img" src="./images/Team.jpg" alt="Team members gathered together outdoors">
+                    </button>
+                </div>
+
+                <div class="lightbox-panel hidden-box" id="lightboxPanel">
+                    <div class="lightbox-top">
+                        <h3 class="card-title" id="lightboxTitle">Photo Viewer</h3>
+                        <button class="btn btn-secondary" type="button" id="closeLightboxBtn">Close Viewer</button>
+                    </div>
+                    <img class="lightbox-img" id="lightboxImg" src="./images/Office1.jpg" alt="Workstation and consultation desk at Eliza Tax And Accounting Services office">
+                    <p class="card-text" id="lightboxCaption">Workstation and consultation desk at Eliza Tax And Accounting Services office</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="sticky-cta-bar">
+        <div class="container sticky-cta-inner">
+            <span class="sticky-cta-text">358 Google Reviews — All 5-Star Reviews</span>
+            <a class="btn btn-accent" href="./contact.html">Book Now</a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h2 class="footer-heading">Eliza Tax And Accounting Services</h2>
+                <p class="footer-text">Kazhakuttom Railway Station Rd, opposite Govt. HSS, Pallinada, Kazhakkoottam, Thiruvananthapuram, Kerala 695582</p>
+                <p class="footer-text">Phone: <a class="footer-link" href="tel:+919447151337">+91 94471 51337</a></p>
+                <p class="footer-text">Email: <a class="footer-link" href="mailto:binuthomastk@gmail.com">binuthomastk@gmail.com</a></p>
+            </div>
+            <div>
+                <h3 class="footer-subheading">Pages</h3>
+                <ul class="footer-list">
+                    <li><a class="footer-link" href="./index.html">Home</a></li>
+                    <li><a class="footer-link" href="./services.html">Services</a></li>
+                    <li><a class="footer-link" href="./about.html">About</a></li>
+                    <li><a class="footer-link" href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-subheading">Hours &amp; Social</h3>
+                <p class="footer-text">Mon – Sat: 8:30 AM – 6:30 PM (Closed Sunday)</p>
+                <ul class="footer-list">
+                    <li><a class="footer-link" href="https://www.instagram.com/tax.eliza_/">Instagram (@tax.eliza_)</a></li>
+                    <li><a class="footer-link" href="https://www.facebook.com/ElizaTaxSolutions/">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
