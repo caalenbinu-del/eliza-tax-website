@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Eliza Tax And Accounting Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a class="brand-link" href="./index.html">
+                <img class="brand-logo" src="./images/image_099709.png" alt="Eliza Tax And Accounting Services logo" width="44" height="44">
+                <span class="brand-name">Eliza Tax And Accounting Services</span>
+            </a>
+            <button class="menu-toggle" type="button" id="menuToggle" aria-label="Toggle navigation menu">Menu</button>
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="./index.html">Home</a></li>
+                    <li><a class="nav-link active" href="./services.html">Services</a></li>
+                    <li><a class="nav-link" href="./about.html">About</a></li>
+                    <li><a class="nav-link" href="./careers.html">Careers</a></li>
+                    <li><a class="nav-link nav-cta" href="./contact.html">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container banner-flex">
+                <div>
+                    <h1 class="page-title">Accounting, Tax &amp; Compliance Services</h1>
+                    <p class="page-lead">Filter by category to review our services for individuals, professionals, and businesses.</p>
+                </div>
+                <a class="btn btn-accent" href="./contact.html">Book Now</a>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container">
+                <div class="filter-bar" id="filterBar">
+                    <button class="filter-btn active" type="button" data-category="all">All Services</button>
+                    <button class="filter-btn" type="button" data-category="tax">Tax &amp; Accounting</button>
+                    <button class="filter-btn" type="button" data-category="registrations">Registrations &amp; Compliance</button>
+                    <button class="filter-btn" type="button" data-category="payroll">Payroll &amp; Labor Compliance</button>
+                </div>
+
+                <div class="cards-grid" id="servicesGrid">
+                    <article class="info-card service-card" data-category="tax">
+                        <p class="card-tag">Core Tax &amp; Accounting</p>
+                        <h2 class="card-title">Accounting &amp; Bookkeeping</h2>
+                        <p class="card-text">General accounting support, handling client accounts, and financial consultation.</p>
+                    </article>
+
+                    <article class="info-card service-card" data-category="tax">
+                        <p class="card-tag">Core Tax &amp; Accounting</p>
+                        <h2 class="card-title">Income Tax Return (ITR) Filing</h2>
+                        <p class="card-text">Tax preparation and ITR filing services for individuals and businesses.</p>
+                    </article>
+
+                    <article class="info-card service-card" data-category="tax">
+                        <p class="card-tag">Core Tax &amp; Accounting</p>
+                        <h2 class="card-title">Tax Management &amp; Advisory</h2>
+                        <p class="card-text">Tax consultancy and tax management tailored to clients.</p>
+                    </article>
+
+                    <article class="info-card service-card" data-category="tax">
+                        <p class="card-tag">Core Tax &amp; Accounting</p>
+                        <h2 class="card-title">Audit Services</h2>
+                        <p class="card-text">Financial and tax-related auditing support.</p>
+                    </article>
+
+                    <article class="info-card service-card" data-category="registrations">
+                        <p class="card-tag">Registrations &amp; Compliance</p>
+                        <h2 class="card-title">GST Registration &amp; Return Filing</h2>
+                        <p class="card-text">Goods and Services Tax registration, compliance, and return filing.</p>
+                    </article>
+
+                    <article class="info-card service-card" data-category="registrations">
+                        <p class="card-tag">Registrations &amp; Compliance</p>
+                        <h2 class="card-title">Company Registration &amp; Incorporation</h2>
+                        <p class="card-text">Business and company registration and incorporation services.</p>
+                    </article>
+
+                    <article class="info-card service-card" data-category="registrations">
+                        <p class="card-tag">Registrations &amp; Compliance</p>
+                        <h2 class="card-title">IEC Registration</h2>
+                        <p class="card-text">Import Export Code registration support for trade operations.</p>
+                    </article>
+
+                    <article class="info-card service-card" data-category="registrations">
+                        <p class="card-tag">Registrations &amp; Compliance</p>
+                        <h2 class="card-title">Trademark Registration</h2>
+                        <p class="card-text">Trademark registration support to protect brand names and marks.</p>
+                    </article>
+
+                    <article class="info-card service-card" data-category="payroll">
+                        <p class="card-tag">Payroll &amp; Labor Compliance</p>
+                        <h2 class="card-title">PF, ESI &amp; Payroll Processing</h2>
+                        <p class="card-text">Provident Fund (PF), Employee State Insurance (ESI), and payroll processing.</p>
+                    </article>
+                </div>
+
+                <div class="panel-box checklist-box">
+                    <h2 class="section-title">Complete Service Directory</h2>
+                    <ul class="service-index-list">
+                        <li>Core Tax &amp; Accounting: Accounting &amp; Bookkeeping, Income Tax Return (ITR) Filing, Tax Management &amp; Advisory, Audit Services</li>
+                        <li>Registrations &amp; Compliance: GST Registration &amp; Return Filing, Company Registration &amp; Incorporation, IEC Registration, Trademark Registration</li>
+                        <li>Payroll &amp; Labor Compliance: PF, ESI &amp; Payroll Processing</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block section-alt">
+            <div class="container location-box">
+                <div>
+                    <h2 class="section-title">Have Questions About a Service?</h2>
+                    <p class="section-text">Reach out to our Kazhakuttom team to book a consultation or request guidance.</p>
+                </div>
+                <div class="location-links">
+                    <a class="btn btn-primary" href="./contact.html">Book Now</a>
+                    <a class="btn btn-secondary" href="tel:+919447151337">Call +91 94471 51337</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="sticky-cta-bar">
+        <div class="container sticky-cta-inner">
+            <span class="sticky-cta-text">Need tax, GST, or registration help?</span>
+            <a class="btn btn-accent" href="./contact.html">Book Now</a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h2 class="footer-heading">Eliza Tax And Accounting Services</h2>
+                <p class="footer-text">Kazhakuttom Railway Station Rd, opposite Govt. HSS, Pallinada, Kazhakkoottam, Thiruvananthapuram, Kerala 695582</p>
+                <p class="footer-text">Phone: <a class="footer-link" href="tel:+919447151337">+91 94471 51337</a></p>
+                <p class="footer-text">Email: <a class="footer-link" href="mailto:binuthomastk@gmail.com">binuthomastk@gmail.com</a></p>
+            </div>
+            <div>
+                <h3 class="footer-subheading">Pages</h3>
+                <ul class="footer-list">
+                    <li><a class="footer-link" href="./index.html">Home</a></li>
+                    <li><a class="footer-link" href="./services.html">Services</a></li>
+                    <li><a class="footer-link" href="./about.html">About</a></li>
+                    <li><a class="footer-link" href="./careers.html">Careers</a></li>
+                    <li><a class="footer-link" href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-subheading">Hours &amp; Social</h3>
+                <p class="footer-text">Mon – Sat: 8:30 AM – 6:30 PM (Closed Sunday)</p>
+                <ul class="footer-list">
+                    <li><a class="footer-link" href="https://www.instagram.com/tax.eliza_/">Instagram (@tax.eliza_)</a></li>
+                    <li><a class="footer-link" href="https://www.facebook.com/ElizaTaxSolutions/">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
