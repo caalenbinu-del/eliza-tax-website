@@ -367,7 +367,6 @@ document.addEventListener("DOMContentLoaded", function () {
             const startYear = document.getElementById("startYear");
             const startMonth = document.getElementById("startMonth");
             const startDay = document.getElementById("startDay");
-            const appResume = document.getElementById("resumeUpload");
             const appConsent = document.getElementById("careerConsent");
             const expRadios = careerForm.querySelectorAll("input[name='entry.700987841']");
             const eduRadios = careerForm.querySelectorAll("input[name='entry.159263387']");
@@ -386,11 +385,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 }
             }
 
-            let fileLabel = "None selected";
-            if (appResume && appResume.files && appResume.files.length > 0) {
-                fileLabel = appResume.files[0].name;
-            }
-
             const dateText = (startYear ? startYear.value : "") + "-" + (startMonth ? startMonth.value : "") + "-" + (startDay ? startDay.value : "");
 
             const previewName = document.getElementById("previewName");
@@ -401,7 +395,6 @@ document.addEventListener("DOMContentLoaded", function () {
             const previewEducation = document.getElementById("previewEducation");
             const previewMotivation = document.getElementById("previewMotivation");
             const previewStartDate = document.getElementById("previewStartDate");
-            const previewResume = document.getElementById("previewResume");
             const previewConsent = document.getElementById("previewConsent");
 
             if (previewName) {
@@ -427,9 +420,6 @@ document.addEventListener("DOMContentLoaded", function () {
             }
             if (previewStartDate) {
                 previewStartDate.textContent = "Earliest Start Date: " + dateText;
-            }
-            if (previewResume) {
-                previewResume.textContent = "Resume File: " + fileLabel;
             }
             if (previewConsent) {
                 previewConsent.textContent = "Consent Confirmed: " + (appConsent && appConsent.checked ? "Yes" : "No");
