@@ -126,59 +126,73 @@
             <div class="container contact-grid">
                 <div class="form-card">
                     <h2 class="card-title">Submit Your Application</h2>
-                    <form id="careerForm" class="contact-form" action="mailto:binuthomastk@gmail.com" method="post">
+                    <form id="careerForm" class="contact-form" action="https://docs.google.com/forms/d/e/1FAIpQLSfWCTNYCPzOx5LMEvjzcpCp5PvF-6SvGi2X2ecrPfSGE3D3kg/formResponse" method="post">
                         <h3 class="card-subheading">Personal Information</h3>
 
                         <div class="form-group">
                             <label class="form-label" for="applicantName">Full Name *</label>
-                            <input class="form-input" type="text" id="applicantName" name="applicantName" required minlength="2" maxlength="80">
+                            <input class="form-input" type="text" id="applicantName" name="entry.1610971142" required minlength="2" maxlength="80">
                         </div>
 
                         <div class="form-group">
                             <label class="form-label" for="applicantEmail">Email Address *</label>
-                            <input class="form-input" type="email" id="applicantEmail" name="applicantEmail" required maxlength="100">
+                            <input class="form-input" type="email" id="applicantEmail" name="entry.1124756233" required maxlength="100">
                         </div>
 
                         <div class="form-group">
                             <label class="form-label" for="applicantPhone">Contact Number *</label>
-                            <input class="form-input" type="text" id="applicantPhone" name="applicantPhone" required minlength="7" maxlength="20">
+                            <input class="form-input" type="text" id="applicantPhone" name="entry.373073464" required minlength="7" maxlength="20">
                         </div>
 
                         <h3 class="card-subheading">Career Preferences</h3>
 
                         <div class="form-group">
-                            <label class="form-label" for="positionApplying">Position Applying For *</label>
-                            <input class="form-input" type="text" id="positionApplying" name="positionApplying" value="Accounting" required maxlength="100">
+                            <label class="form-label" for="positionApplying">Position Applied For *</label>
+                            <input class="form-input" type="text" id="positionApplying" name="entry.895481177" value="Accounting" required maxlength="100">
                         </div>
 
                         <div class="form-group">
-                            <span class="form-label">Experience Level *</span>
-                            <label class="checkbox-group"><input type="radio" name="experienceLevel" value="Fresher" checked> Fresher</label>
-                            <label class="checkbox-group"><input type="radio" name="experienceLevel" value="Less than 2 years"> Less than 2 years</label>
-                            <label class="checkbox-group"><input type="radio" name="experienceLevel" value="2-5 years"> 2-5 years</label>
-                            <label class="checkbox-group"><input type="radio" name="experienceLevel" value="5+ years"> 5+ years</label>
+                            <span class="form-label">Years of Relevant Experience *</span>
+                            <label class="checkbox-group"><input type="radio" name="entry.700987841" value="Fresher" checked> Fresher</label>
+                            <label class="checkbox-group"><input type="radio" name="entry.700987841" value="1-3 years"> 1-3 years</label>
+                            <label class="checkbox-group"><input type="radio" name="entry.700987841" value="3-5 years"> 3-5 years</label>
+                            <label class="checkbox-group"><input type="radio" name="entry.700987841" value="5+ years"> 5+ years</label>
                         </div>
 
                         <div class="form-group">
-                            <label class="form-label" for="educationQual">Educational Qualification *</label>
-                            <input class="form-input" type="text" id="educationQual" name="educationQual" required maxlength="120">
+                            <span class="form-label">Educational Qualification *</span>
+                            <label class="checkbox-group"><input type="radio" name="entry.159263387" value="Plus 2"> Plus 2</label>
+                            <label class="checkbox-group"><input type="radio" name="entry.159263387" value="B.Com" checked> B.Com</label>
+                            <label class="checkbox-group"><input type="radio" name="entry.159263387" value="M.Com"> M.Com</label>
+                            <label class="checkbox-group"><input type="radio" name="entry.159263387" value="ACCA (Currently/Studying)"> ACCA (Currently/Studying)</label>
+                            <label class="checkbox-group"><input type="radio" name="entry.159263387" value="CA Inter"> CA Inter</label>
                         </div>
 
                         <div class="form-group">
-                            <label class="form-label" for="whyJoinEliza">Why would you like to join Eliza?</label>
-                            <input class="form-input" type="text" id="whyJoinEliza" name="whyJoinEliza" maxlength="250">
+                            <label class="form-label" for="whyJoinEliza">Tell us about a challenging project you worked on and how you overcame obstacles.</label>
+                            <input class="form-input" type="text" id="whyJoinEliza" name="entry.94348685" maxlength="250">
+                        </div>
+
+                        <div class="form-group">
+                            <span class="form-label">Earliest Available Start Date *</span>
+                            <div class="date-time-row">
+                                <input class="form-input" type="number" id="startYear" name="entry.1902754173_year" value="2026" min="2026" max="2030" required>
+                                <input class="form-input" type="number" id="startMonth" name="entry.1902754173_month" value="12" min="1" max="12" required>
+                                <input class="form-input" type="number" id="startDay" name="entry.1902754173_day" value="15" min="1" max="31" required>
+                            </div>
+                            <p class="card-text">Enter Year, Month, and Day.</p>
                         </div>
 
                         <h3 class="card-subheading">Resume / CV</h3>
 
                         <div class="form-group">
                             <label class="form-label" for="resumeUpload">Upload Your Resume</label>
-                            <input class="form-input" type="file" id="resumeUpload" name="resumeUpload" accept=".pdf,.doc,.docx">
+                            <input class="form-input" type="file" id="resumeUpload" accept=".pdf,.doc,.docx">
                             <p class="card-text">PDF or DOCX format recommended. Maximum file size should be configured by the website administrator.</p>
                         </div>
 
                         <div class="form-group checkbox-group">
-                            <input type="checkbox" id="careerConsent" name="careerConsent" required>
+                            <input type="checkbox" id="careerConsent" required>
                             <label class="form-label" for="careerConsent">I confirm that the information provided is accurate and consent to the use of my information for recruitment purposes.</label>
                         </div>
 
@@ -199,7 +213,8 @@
                     <p class="card-text" id="previewPosition">Position: -</p>
                     <p class="card-text" id="previewExperience">Experience: -</p>
                     <p class="card-text" id="previewEducation">Qualification: -</p>
-                    <p class="card-text" id="previewMotivation">Motivation: -</p>
+                    <p class="card-text" id="previewMotivation">Project / Motivation: -</p>
+                    <p class="card-text" id="previewStartDate">Earliest Start Date: -</p>
                     <p class="card-text" id="previewResume">Resume File: -</p>
                     <p class="card-text" id="previewConsent">Consent Confirmed: No</p>
                     <p class="card-text">Note: Static/client-side preview cannot handle secure backend storage, malware scanning, or automated recruitment emails until connected to a server/backend.</p>

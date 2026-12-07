@@ -41,35 +41,46 @@
             <div class="container contact-grid">
                 <div class="form-card">
                     <h2 class="card-title">Send Inquiry / Book Consultation</h2>
-                    <!-- Replace action with your Google Form viewform URL if desired; mailto works directly as fallback -->
-                    <form id="contactForm" class="contact-form" action="mailto:binuthomastk@gmail.com" method="post">
+                    <form id="contactForm" class="contact-form" action="https://docs.google.com/forms/d/e/1FAIpQLSc-rrGtvCl2RNmE7-uMfvyZN-YH37j_hhv8mtUUG88GbzzV5w/formResponse" method="post">
                         <div class="form-group">
-                            <label class="form-label" for="clientName">Full Name</label>
-                            <input class="form-input" type="text" id="clientName" name="clientName" required minlength="2" maxlength="80">
+                            <label class="form-label" for="clientName">Full Name *</label>
+                            <input class="form-input" type="text" id="clientName" name="entry.2067209013" required minlength="2" maxlength="80">
                         </div>
 
                         <div class="form-group">
-                            <label class="form-label" for="clientEmail">Email Address</label>
-                            <input class="form-input" type="email" id="clientEmail" name="clientEmail" required maxlength="100">
+                            <label class="form-label" for="clientEmail">Email Address *</label>
+                            <input class="form-input" type="email" id="clientEmail" name="entry.1427537171" required maxlength="100">
                         </div>
 
                         <div class="form-group">
-                            <label class="form-label" for="clientPhone">Phone Number</label>
-                            <input class="form-input" type="text" id="clientPhone" name="clientPhone" required minlength="7" maxlength="20">
+                            <label class="form-label" for="clientPhone">Phone Number *</label>
+                            <input class="form-input" type="text" id="clientPhone" name="entry.1774223814" required minlength="7" maxlength="20">
                         </div>
 
                         <div class="form-group">
-                            <label class="form-label" for="serviceTopic">Service Needed</label>
-                            <input class="form-input" type="text" id="serviceTopic" name="serviceTopic" value="ITR / GST / Consultation" required maxlength="120">
+                            <label class="form-label" for="serviceTopic">Service or Inquiry Needed *</label>
+                            <input class="form-input" type="text" id="serviceTopic" name="entry.58786694" value="ITR / GST / Consultation" required maxlength="120">
                         </div>
 
                         <div class="form-group">
-                            <label class="form-label" for="inquiryDetails">Message &amp; Preferred Time</label>
-                            <input class="form-input" type="text" id="inquiryDetails" name="inquiryDetails" required minlength="5" maxlength="250">
+                            <span class="form-label">Preferred Date &amp; Time (24-Hour Format)</span>
+                            <div class="date-time-row">
+                                <input class="form-input" type="number" id="prefYear" name="entry.1879107602_year" value="2026" min="2026" max="2030">
+                                <input class="form-input" type="number" id="prefMonth" name="entry.1879107602_month" value="12" min="1" max="12">
+                                <input class="form-input" type="number" id="prefDay" name="entry.1879107602_day" value="10" min="1" max="31">
+                                <input class="form-input" type="number" id="prefHour" name="entry.1879107602_hour" value="10" min="0" max="23">
+                                <input class="form-input" type="number" id="prefMinute" name="entry.1879107602_minute" value="30" min="0" max="59">
+                            </div>
+                            <p class="card-text">Enter Year, Month, Day, Hour (0–23), and Minute (0–59).</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="inquiryDetails">Additional Details or Message</label>
+                            <input class="form-input" type="text" id="inquiryDetails" name="entry.304745020" maxlength="250">
                         </div>
 
                         <div class="form-group checkbox-group">
-                            <input type="checkbox" id="callbackConfirm" name="callbackConfirm" required>
+                            <input type="checkbox" id="callbackConfirm" name="entry.1195906640" value="Yes" required>
                             <label class="form-label" for="callbackConfirm">I confirm my contact details are accurate for a callback or consultation.</label>
                         </div>
 

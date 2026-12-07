@@ -320,22 +320,20 @@ document.addEventListener("DOMContentLoaded", function () {
             const emailInput = document.getElementById("clientEmail");
             const phoneInput = document.getElementById("clientPhone");
             const topicInput = document.getElementById("serviceTopic");
-            const detailsInput = document.getElementById("inquiryDetails");
             const confirmBox = document.getElementById("callbackConfirm");
 
             const cleanName = nameInput ? nameInput.value.trim() : "";
             const cleanEmail = emailInput ? emailInput.value.trim() : "";
             const cleanPhone = phoneInput ? phoneInput.value.trim() : "";
             const cleanTopic = topicInput ? topicInput.value.trim() : "";
-            const cleanDetails = detailsInput ? detailsInput.value.trim() : "";
             const isChecked = confirmBox ? confirmBox.checked : false;
 
-            if (cleanName.length < 2 || cleanEmail.indexOf("@") === -1 || cleanPhone.length < 7 || cleanTopic.length < 2 || cleanDetails.length < 5 || !isChecked) {
+            if (cleanName.length < 2 || cleanEmail.indexOf("@") === -1 || cleanPhone.length < 7 || cleanTopic.length < 2 || !isChecked) {
                 formStatus.textContent = "Please fill in all required fields with valid details and check the confirmation box.";
                 return;
             }
 
-            formStatus.textContent = "Details checked for " + cleanName + ". Your email client or form endpoint is opening with your inquiry.";
+            formStatus.textContent = "Submitting booking details for " + cleanName + "...";
         });
     }
 
@@ -365,11 +363,14 @@ document.addEventListener("DOMContentLoaded", function () {
             const appEmail = document.getElementById("applicantEmail");
             const appPhone = document.getElementById("applicantPhone");
             const appPosition = document.getElementById("positionApplying");
-            const appEducation = document.getElementById("educationQual");
             const appMotivation = document.getElementById("whyJoinEliza");
+            const startYear = document.getElementById("startYear");
+            const startMonth = document.getElementById("startMonth");
+            const startDay = document.getElementById("startDay");
             const appResume = document.getElementById("resumeUpload");
             const appConsent = document.getElementById("careerConsent");
-            const expRadios = careerForm.querySelectorAll("input[name='experienceLevel']");
+            const expRadios = careerForm.querySelectorAll("input[name='entry.700987841']");
+            const eduRadios = careerForm.querySelectorAll("input[name='entry.159263387']");
 
             let selectedExperience = "Fresher";
             for (const radio of expRadios) {
@@ -378,10 +379,19 @@ document.addEventListener("DOMContentLoaded", function () {
                 }
             }
 
+            let selectedEducation = "B.Com";
+            for (const eduRadio of eduRadios) {
+                if (eduRadio.checked) {
+                    selectedEducation = eduRadio.value;
+                }
+            }
+
             let fileLabel = "None selected";
             if (appResume && appResume.files && appResume.files.length > 0) {
                 fileLabel = appResume.files[0].name;
             }
+
+            const dateText = (startYear ? startYear.value : "") + "-" + (startMonth ? startMonth.value : "") + "-" + (startDay ? startDay.value : "");
 
             const previewName = document.getElementById("previewName");
             const previewEmail = document.getElementById("previewEmail");
@@ -390,6 +400,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const previewExperience = document.getElementById("previewExperience");
             const previewEducation = document.getElementById("previewEducation");
             const previewMotivation = document.getElementById("previewMotivation");
+            const previewStartDate = document.getElementById("previewStartDate");
             const previewResume = document.getElementById("previewResume");
             const previewConsent = document.getElementById("previewConsent");
 
@@ -409,10 +420,13 @@ document.addEventListener("DOMContentLoaded", function () {
                 previewExperience.textContent = "Experience: " + selectedExperience;
             }
             if (previewEducation) {
-                previewEducation.textContent = "Qualification: " + (appEducation ? appEducation.value.trim() : "");
+                previewEducation.textContent = "Qualification: " + selectedEducation;
             }
             if (previewMotivation) {
-                previewMotivation.textContent = "Motivation: " + (appMotivation ? appMotivation.value.trim() : "");
+                previewMotivation.textContent = "Project / Motivation: " + (appMotivation ? appMotivation.value.trim() : "");
+            }
+            if (previewStartDate) {
+                previewStartDate.textContent = "Earliest Start Date: " + dateText;
             }
             if (previewResume) {
                 previewResume.textContent = "Resume File: " + fileLabel;
